@@ -1,0 +1,23 @@
+header {
+    color: black;
+    margin: 10px;
+    display: flex;
+    justify-content: center; /* Centraliza na horizontal */
+    align-items: center;     /* Centraliza na vertical */
+    height: 100px;  
+}
+p{
+    color: black;
+    margin: 10px;
+    display: flex;
+    justify-content: center; /* Centraliza na horizontal */
+    align-items: center;     /* Centraliza na vertical */
+    height: 100px;  
+}
+button {
+    background-color: rgb(49, 49, 49);
+    color: white;
+    width: 100px;
+    height: 40px;
+    margin: 100px;
+}
